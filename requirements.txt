@@ -1,0 +1,8 @@
+ultralytics>=8.4.0
+supervision
+gradio>=4.0.0
+opencv-python-headless
+matplotlib
+numpy
+torch
+sahi

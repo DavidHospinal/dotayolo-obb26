@@ -1,0 +1,7 @@
+.venv/
+.idea/
+.claude/
+*.md
+!README.md
+*.txt
+!requirements.txt
